@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteRepositoriesConfiguration">
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Central Repository" />
+      <option name="url" value="https://repo.maven.apache.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss-eap-repository" />
+      <option name="name" value="jboss-eap-repository" />
+      <option name="url" value="file://$MAVEN_REPOSITORY$" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="redhat-brew-eap80" />
+      <option name="name" value="RedHat Brew latest for EAP 8.0" />
+      <option name="url" value="https://download.eng.brq.redhat.com/brewroot/repos/jb-eap-8.0-maven-build/latest/maven/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="eap-local-maven-repository" />
+      <option name="name" value="eap-local-maven-repository" />
+      <option name="url" value="file://$MAVEN_REPOSITORY$" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Maven Central repository" />
+      <option name="url" value="https://repo1.maven.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="nexus-codehaus-snapshots2" />
+      <option name="name" value="Nexus Codehaus Snapshots" />
+      <option name="url" value="https://nexus.corp.redhat.com/repository/maven-central" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss-public-repository-group" />
+      <option name="name" value="JBoss Public Maven Repository Group" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/groups/public" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="maven.repository.redhat.com" />
+      <option name="name" value="maven.repository.redhat.com" />
+      <option name="url" value="https://maven.repository.redhat.com/ga/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss-public-repository-devel-group" />
+      <option name="name" value="JBoss Public Maven Repository Devel Group" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/groups/developer/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="redhat-brew-eap70" />
+      <option name="name" value="RedHat Brew rhel7 latest for EAP 7.0" />
+      <option name="url" value="https://download.eng.brq.redhat.com/brewroot/repos/jb-eap-7.0-rhel-7-maven-build/latest/maven/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss.community" />
+      <option name="name" value="JBoss Community repository" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/repositories/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="eap-local-maven-repository" />
+      <option name="name" value="eap-local-maven-repository" />
+      <option name="url" value="file://$MAVEN_REPOSITORY$" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss-eap-repository" />
+      <option name="name" value="jboss-eap-repository" />
+      <option name="url" value="file://$MAVEN_REPOSITORY$" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="redhat-brew-eap71" />
+      <option name="name" value="RedHat Brew rhel7 latest for EAP 7.1" />
+      <option name="url" value="https://download.eng.brq.redhat.com/brewroot/repos/jb-eap-7.1-rhel-7-maven-build/latest/maven/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss-community-repository" />
+      <option name="name" value="jboss-community-repository" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/groups/public/" />
+    </remote-repository>
+  </component>
+</project>
